@@ -1,0 +1,339 @@
+/* ===========================
+   CONFIGURACIÓN GENERAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+
+    background:#edf2f7;
+
+    color:#333;
+
+    line-height:1.6;
+
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+
+    background:linear-gradient(135deg,#0d47a1,#1976d2);
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+header h1{
+
+    font-size:32px;
+
+}
+
+/* ===========================
+   NAV
+=========================== */
+
+nav{
+
+    background:#1565c0;
+
+    color:white;
+
+    text-align:center;
+
+    padding:15px;
+
+    font-size:18px;
+
+}
+
+/* ===========================
+   SECCIONES
+=========================== */
+
+section{
+
+    width:90%;
+
+    max-width:1000px;
+
+    margin:30px auto;
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    box-shadow:0px 5px 18px rgba(0,0,0,.15);
+
+}
+
+section h2{
+
+    color:#1565c0;
+
+    margin-bottom:20px;
+
+}
+
+/* ===========================
+   FORMULARIO
+=========================== */
+
+form{
+
+    text-align:center;
+
+}
+
+input[type=file]{
+
+    width:100%;
+
+    padding:14px;
+
+    border:2px dashed #1976d2;
+
+    border-radius:8px;
+
+    background:#f8fbff;
+
+    cursor:pointer;
+
+}
+
+button{
+
+    margin-top:20px;
+
+    background:#1976d2;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 30px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#0d47a1;
+
+    transform:scale(1.05);
+
+}
+
+/* ===========================
+   MENSAJES
+=========================== */
+
+strong{
+
+    display:block;
+
+    margin-top:20px;
+
+    padding:15px;
+
+    background:#d4edda;
+
+    color:#155724;
+
+    border-radius:6px;
+
+}
+
+/* ===========================
+   TABLA
+=========================== */
+
+.tabla-responsive{
+
+    overflow-x:auto;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    min-width:700px;
+
+}
+
+th{
+
+    background:#1976d2;
+
+    color:white;
+
+    padding:14px;
+
+}
+
+td{
+
+    padding:12px;
+
+    text-align:center;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+tr:nth-child(even){
+
+    background:#f5f7fa;
+
+}
+
+tr:hover{
+
+    background:#e8f0fe;
+
+}
+
+/* ===========================
+   ENLACES
+=========================== */
+
+a{
+
+    color:#1565c0;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+a:hover{
+
+    color:#0d47a1;
+
+    text-decoration:underline;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    margin-top:40px;
+
+    background:#0d47a1;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+header{
+
+    padding:20px;
+
+}
+
+header h1{
+
+    font-size:24px;
+
+}
+
+nav{
+
+    font-size:15px;
+
+}
+
+section{
+
+    width:95%;
+
+    padding:18px;
+
+}
+
+button{
+
+    width:100%;
+
+}
+
+input[type=file]{
+
+    font-size:14px;
+
+}
+
+table{
+
+    font-size:14px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+header h1{
+
+    font-size:20px;
+
+}
+
+section{
+
+    padding:15px;
+
+}
+
+button{
+
+    font-size:15px;
+
+}
+
+table{
+
+    font-size:13px;
+
+}
+
+}
